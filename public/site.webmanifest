@@ -1,0 +1,15 @@
+{
+  "name": "KIMI Construction",
+  "short_name": "KIMI",
+  "icons": [
+    {
+      "src": "/favicon.ico",
+      "sizes": "64x64",
+      "type": "image/x-icon"
+    }
+  ],
+  "start_url": "/",
+  "display": "standalone",
+  "theme_color": "#0F172A",
+  "background_color": "#FFFFFF"
+}
